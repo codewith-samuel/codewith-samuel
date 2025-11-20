@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/your-username/your-repo/main/samuel.jpg" alt="Profile Image" width="160" style="border-radius: 50%;">
+  <img src="blob:https://github.com/851ed6d2-94a9-4974-811e-fccf9b7622e0" alt="Profile Image" width="160" style="border-radius: 50%;">
 </p>
 
 <h1 align="center">Hi, I'm <strong>Samuel Waithaka</strong> 👋</h1>
